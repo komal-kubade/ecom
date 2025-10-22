@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones Pro",
+    "price": 4999,
+    "image": "🎧",
+    "category": "Audio",
+    "description": "Premium sound quality with active noise cancellation. 30-hour battery life. Bluetooth 5.0 connectivity. Water resistant design.",
+    "rating": 4.5,
+    "reviews": 245,
+    "inStock": true,
+    "specifications": ["30-hour battery", "ANC enabled", "Bluetooth 5.0", "Foldable design"]
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch Ultra",
+    "price": 12999,
+    "image": "⌚",
+    "category": "Wearables",
+    "description": "Track fitness, monitor heart rate, and receive notifications. Water resistant IP68. AMOLED display with always-on mode.",
+    "rating": 4.8,
+    "reviews": 512,
+    "inStock": true,
+    "specifications": ["AMOLED display", "IP68 waterproof", "Heart rate monitor", "GPS enabled"]
+  },
+  {
+    "id": 3,
+    "name": "Premium Phone Case",
+    "price": 1299,
+    "image": "📱",
+    "category": "Accessories",
+    "description": "Durable protection with premium materials. Available in multiple colors. Slim design with shock absorption.",
+    "rating": 4.3,
+    "reviews": 189,
+    "inStock": true,
+    "specifications": ["Slim profile", "Shock resistant", "Multiple colors", "Easy access buttons"]
+  },
+  {
+    "id": 4,
+    "name": "Ultra Fast USB-C Cable",
+    "price": 899,
+    "image": "🔌",
+    "category": "Cables",
+    "description": "Fast charging cable, 2 meter length. Supports up to 60W charging. Nylon braided for durability.",
+    "rating": 4.6,
+    "reviews": 423,
+    "inStock": true,
+    "specifications": ["2-meter length", "60W charging", "Nylon braided", "Durable connectors"]
+  },
+  {
+    "id": 5,
+    "name": "Portable Bluetooth Speaker",
+    "price": 3499,
+    "image": "🔊",
+    "category": "Audio",
+    "description": "Waterproof speaker with 12-hour battery. Crystal clear 360° sound. IPX7 rated for water resistance.",
+    "rating": 4.7,
+    "reviews": 356,
+    "inStock": true,
+    "specifications": ["12-hour battery", "IPX7 waterproof", "360° sound", "Portable design"]
+  },
+  {
+    "id": 6,
+    "name": "Tempered Glass Screen Protector",
+    "price": 599,
+    "image": "🛡️",
+    "category": "Accessories",
+    "description": "Tempered glass with 9H hardness. Anti-fingerprint coating. Easy installation.",
+    "rating": 4.4,
+    "reviews": 678,
+    "inStock": true,
+    "specifications": ["9H hardness", "Anti-fingerprint", "Easy installation", "Bubble-free application"]
+  },
+  {
+    "id": 7,
+    "name": "Fast Wireless Charger",
+    "price": 1999,
+    "image": "⚡",
+    "category": "Charging",
+    "description": "Fast wireless charging pad. Works with all Qi-enabled devices. LED indicator for charging status.",
+    "rating": 4.7,
+    "reviews": 234,
+    "inStock": true,
+    "specifications": ["10W fast charging", "Qi compatible", "LED indicator", "Non-slip base"]
+  },
+  {
+    "id": 8,
+    "name": "Adjustable Phone Stand",
+    "price": 799,
+    "image": "📺",
+    "category": "Accessories",
+    "description": "Adjustable aluminum stand for phones and tablets. Foldable design. Non-slip base.",
+    "rating": 4.5,
+    "reviews": 156,
+    "inStock": true,
+    "specifications": ["Aluminum construction", "Adjustable angle", "Foldable", "Universal fit"]
+  }
+]
